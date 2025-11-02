@@ -1,0 +1,10 @@
+DerivedData/
+build/
+*.xcuserstate
+*.xcscmblueprint
+*.xcworkspace/xcuserdata/
+**/*.xcuserdatad/
+.DS_Store
+.build/
+Pods/
+Carthage/
